@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guia de Segurança Digital para a Melhor Idade</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- MENU DE ACESSIBILIDADE SIMPLES -->
+  <nav id="menu-acessibilidade" class="menu-acessibilidade" aria-label="Menu de Acessibilidade">
+    <span class="titulo-acessibilidade">⚙️ Opções de Acessibilidade</span>
+    <div class="lista-botoes-acessibilidade">
+      <button id="botao-ler-pagina" class="botao" onclick="lerPagina()" aria-label="Ativar leitura da página em voz alta">
+        🔊 Ler Página
+      </button>
+
+      <button id="botao-parar-leitura" class="botao" onclick="pararLeitura()" aria-label="Parar a leitura em voz alta">
+        ⏹️ Parar Voz
+      </button>
+
+      <button id="botao-aumentar-fonte" class="botao" onclick="alterarTamanhoFonte(0.1)" aria-label="Aumentar tamanho do texto">
+        A+ Aumentar Fonte
+      </button>
+
+      <button id="botao-diminuir-fonte" class="botao" onclick="alterarTamanhoFonte(-0.1)" aria-label="Diminuir tamanho do texto">
+        A- Diminuir Fonte
+      </button>
+
+      <button id="botao-alto-contraste" class="botao" onclick="alternarContraste()" aria-label="Alternar modo de alto contraste">
+        👁️ Alto Contraste
+      </button>
+    </div>
+  </nav>
+
+  <!-- SEÇÃO 1: Início e Banner com Botão de Ajuda Funcional -->
+  <header class="banner-principal">
+    <h1>🛡️ Guia de Segurança Digital</h1>
+    <p>Aprenda a navegar na internet de forma segura e proteja seus dados de golpes.</p>
+    <a href="#modal-ajuda" class="botao botao-alerta" aria-label="Preciso de ajuda urgente">
+      🆘 Preciso de Ajuda Agora!
+    </a>
+  </header>
+
+  <main id="conteudo-principal">
+
+    <!-- SEÇÃO 2: Dicas Importantes (3 Dicas Curtas) -->
+    <section id="secao-dicas">
+      <h2>💡 Dicas Importantes</h2>
+      <p>Três regras de ouro simples para manter seu dia a dia seguro:</p>
+
+      <div class="grade-dicas">
+        <div class="item-dica">
+          <h3>1. Desconfie de Urgência</h3>
+          <p>Se alguém pedir dinheiro ou senhas dizendo que é uma "emergência", pare e respire. Golpistas usam a pressa para assustar.</p>
+        </div>
+
+        <div class="item-dica">
+          <h3>2. Não Clique em Links Desconhecidos</h3>
+          <p>Mensagens com prêmios, promoções muito baratas ou avisos de banco geralmente são falsas. Apague o texto!</p>
+        </div>
+
+        <div class="item-dica">
+          <h3>3. Confirme por Telefone</h3>
+          <p>Se um parente ou amigo mandar mensagem pedindo dinheiro por um número novo, ligue para o número antigo dele antes de fazer qualquer coisa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: Direitos na Internet -->
+    <section id="secao-direitos">
+      <h2>⚖️ Seus Direitos na Internet</h2>
+      <p>Assim como na vida fora das telas, você possui direitos garantidos por lei ao usar a internet:</p>
+      
+      <ul class="lista-direitos">
+        <li><strong>Direito à Privacidade:</strong> Seus dados pessoais (como CPF e número de conta) são seus. Nenhuma empresa pode obrigar você a compartilhá-los sem sua permissão clara.</li>
+        <li><strong>Direito à Acessibilidade:</strong> Todos os sites e aplicativos públicos devem ser fáceis de ler e usar por pessoas de todas as idades.</li>
+        <li><strong>Proteção Contra Fraudes:</strong> Se você for vítima de um golpe financeiro na internet, os bancos e empresas têm o dever de ajudar a investigar e proteger sua conta.</li>
+        <li><strong>Atendimento Humano:</strong> Você tem o direito de ser atendido por uma pessoa de verdade nos bancos e serviços, e não apenas por robôs.</li>
+      </ul>
+    </section>
+
+    <!-- SEÇÃO 4: Como saber se estou caindo em um golpe? -->
+    <section id="secao-golpes">
+      <h2>🚨 Como saber se estou caindo em um golpe?</h2>
+      <p>Fique atento! Se você encontrar qualquer uma destas <strong>atitudes suspeitas</strong>, pode ser uma tentativa de golpe:</p>
+
+      <ul class="lista-avisos">
+        <li><strong>Pedem para você não contar a ninguém:</strong> O golpista tenta isolar você pedindo segredo sobre a conversa ou transferência.</li>
+        <li><strong>Oferecem vantagens exageradas:</strong> Prêmios de loteria que você não jogou, investimentos com lucro muito alto ou produtos de graça.</li>
+        <li><strong>Chantam ou ameaçam:</strong> Dizem que sua conta será bloqueada ou que haverá um processo se você não pagar imediatamente.</li>
+        <li><strong>Pedem para você digitar sua senha no telefone:</strong> Bancos verdadeiros <strong>nunca</strong> pedem sua senha por ligação de voz ou mensagem.</li>
+        <li><strong>Enviam um motoboy para buscar seu cartão:</strong> Se o banco ligar dizendo que seu cartão foi clonado e enviar alguém para buscá-los, é golpe!</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- MODAL DE AJUDA FUNCIONAL (Aparece ao clicar no botão do banner) -->
+  <div id="modal-ajuda" class="camada-modal" aria-labelledby="titulo-modal" role="dialog">
+    <div class="conteudo-modal">
+      <h3 id="titulo-modal">Centro de Ajuda Rápida</h3>
+      <p>O que aconteceu ou como você deseja proceder?</p>
+      
+      <div class="acoes-modal">
+        <a href="tel:190" class="botao botao-alerta">
+          📞 Ligar para a Polícia (190)
+        </a>
+        <a href="tel:181" class="botao">
+          🗣️ Disque Denúncia (181)
+        </a>
+        <p class="texto-dica-modal">
+          <strong>Dica:</strong> Se você fez uma transferência suspeita, ligue imediatamente para o número oficial do seu banco (no verso do seu cartão).
+        </p>
+        <a href="#" class="botao botao-fechar">
+          ❌ Fechar esta Janela
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Guia de Segurança Digital Acessível • Conteúdo informativo e seguro.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
